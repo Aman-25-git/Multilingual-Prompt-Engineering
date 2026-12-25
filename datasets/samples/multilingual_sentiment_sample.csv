@@ -1,0 +1,25 @@
+id,text,language,task,label
+1,"ఈ సినిమా చాలా బాగుంది, కథ మరియు నటన అద్భుతంగా ఉన్నాయి",te,Sentiment Analysis,positive
+2,"ఈ సేవ చాలా చెడ్డది, సమయం వృధా అయింది",te,Sentiment Analysis,negative
+3,"సినిమా పర్వాలేదు, సాధారణంగా ఉంది",te,Sentiment Analysis,neutral
+4,"ఈ మొబైల్ ఫోన్ బ్యాటరీ మరియు కెమెరా సూపర్ గా పనిచేస్తున్నాయి",te,Sentiment Analysis,positive
+5,"డెలివరీ చాలా ఆలస్యమైంది మరియు ప్యాకింగ్ పాడైంది",te,Sentiment Analysis,negative
+6,"यह उत्पाद बहुत अच्छा है और इसकी गुणवत्ता शानदार है",hi,Sentiment Analysis,positive
+7,"यह सेवा बिल्कुल बेकार है, मैं इससे बहुत निराश हूँ",hi,Sentiment Analysis,negative
+8,"होटल ठीक-ठाक था, न बहुत अच्छा न बहुत बुरा",hi,Sentiment Analysis,neutral
+9,"फिल्म की कहानी और संगीत दिल को छू लेने वाला है",hi,Sentiment Analysis,positive
+10,"खाना ठंडा था और व्यवहार भी अच्छा नहीं था",hi,Sentiment Analysis,negative
+11,"This product is amazing and exceeded all my expectations!",en,Sentiment Analysis,positive
+12,"Terrible customer support, the device stopped working in two days.",en,Sentiment Analysis,negative
+13,"The package arrived on time; quality is average for the price.",en,Sentiment Analysis,neutral
+14,"Outstanding performance and crystal clear display quality.",en,Sentiment Analysis,positive
+15,"Very disappointed with the software bugs and slow response.",en,Sentiment Analysis,negative
+16,"இந்த திரைப்படம் மிகவும் அருமையாக உள்ளது, இசை சிறப்பு",ta,Sentiment Analysis,positive
+17,"இந்த சேவை மிகவும் மோசமாக உள்ளது, பணம் வீண்",ta,Sentiment Analysis,negative
+18,"தரம் சுமாராக உள்ளது, சாதாரண அனுபவம்",ta,Sentiment Analysis,neutral
+19,"La película fue maravillosa y los actores estuvieron brillantes.",es,Sentiment Analysis,positive
+20,"El servicio fue terrible y la comida llegó fría.",es,Sentiment Analysis,negative
+21,"Le produit est excellent et très facile à utiliser.",fr,Sentiment Analysis,positive
+22,"Mauvaise expérience, je ne recommande pas ce service.",fr,Sentiment Analysis,negative
+23,"الخدمة ممتازة والمنتج عالي الجودة ووصل بسرعة",ar,Sentiment Analysis,positive
+24,"تجربة سيئة للغاية والدعم الفني لا يستجيب",ar,Sentiment Analysis,negative

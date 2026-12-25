@@ -1,0 +1,241 @@
+id,text,language,task,label
+1,"This wireless headphone delivers crystal clear audio and incredible battery life.",en,Sentiment Analysis,positive
+2,"The customer support team resolved my billing issue within five minutes, truly impressive!",en,Sentiment Analysis,positive
+3,"Outstanding screenplay and breathtaking cinematography made this film unforgettable.",en,Sentiment Analysis,positive
+4,"The new software update made the interface noticeably faster and much easier to navigate.",en,Sentiment Analysis,positive
+5,"Delicious food, warm hospitality, and a wonderfully relaxing atmosphere at the restaurant.",en,Sentiment Analysis,positive
+6,"I am thrilled with this laptop; it handles heavy multitasking effortlessly without heating up.",en,Sentiment Analysis,positive
+7,"The online course explained complex machine learning concepts with remarkable clarity.",en,Sentiment Analysis,positive
+8,"Fast shipping and secure packaging ensured the fragile glassware arrived in perfect condition.",en,Sentiment Analysis,positive
+9,"This fitness tracker is lightweight, accurate, and motivates me to stay active every day.",en,Sentiment Analysis,positive
+10,"Brilliant performance from the cast and a deeply moving storyline from start to finish.",en,Sentiment Analysis,positive
+11,"Terrible build quality; the charging port stopped working after just three days of use.",en,Sentiment Analysis,negative
+12,"The delivery was delayed by a week and the support agent was rude and unhelpful.",en,Sentiment Analysis,negative
+13,"Extremely disappointing meal, the soup was cold and the main course lacked any flavor.",en,Sentiment Analysis,negative
+14,"This app crashes constantly after the latest update and drains my phone battery quickly.",en,Sentiment Analysis,negative
+15,"Complete waste of money, the fabric tore on the very first wash.",en,Sentiment Analysis,negative
+16,"Horrible hotel experience with noisy hallways, dirty towels, and broken air conditioning.",en,Sentiment Analysis,negative
+17,"The movie dragged on endlessly with predictable plot twists and wooden acting.",en,Sentiment Analysis,negative
+18,"I regret buying this printer because it keeps jamming and the ink cartridges are overpriced.",en,Sentiment Analysis,negative
+19,"Poor customer service, nobody responded to my refund emails for over two weeks.",en,Sentiment Analysis,negative
+20,"The instructions were confusing and several essential screws were missing from the box.",en,Sentiment Analysis,negative
+21,"The package arrived on Tuesday afternoon and all items listed on the invoice were inside.",en,Sentiment Analysis,neutral
+22,"The camera takes decent photos in daylight, though low-light performance is just average.",en,Sentiment Analysis,neutral
+23,"It is a standard office chair with basic height adjustment and firm cushions.",en,Sentiment Analysis,neutral
+24,"The restaurant menu offers typical regional dishes at moderate neighborhood prices.",en,Sentiment Analysis,neutral
+25,"The documentary covers the historical timeline accurately in a straightforward tone.",en,Sentiment Analysis,neutral
+26,"Battery lasts about a full workday under normal browsing and messaging usage.",en,Sentiment Analysis,neutral
+27,"The hotel room was compact and clean, suitable enough for a brief overnight business trip.",en,Sentiment Analysis,neutral
+28,"This textbook introduces foundational statistics chapters before moving to regression topics.",en,Sentiment Analysis,neutral
+29,"Check-in at the counter took ten minutes and the flight departed on schedule.",en,Sentiment Analysis,neutral
+30,"The shirt fits as expected according to the sizing chart provided on the website.",en,Sentiment Analysis,neutral
+31,"यह स्मार्टफोन बेहद शानदार है और इसकी बैटरी पूरे दो दिन आराम से चलती है।",hi,Sentiment Analysis,positive
+32,"फिल्म की कहानी बहुत ही भावुक और प्रेरणादायक थी, अभिनय भी लाजवाब था।",hi,Sentiment Analysis,positive
+33,"ग्राहक सेवा टीम ने मेरी समस्या को तुरंत और विनम्रता से हल कर दिया।",hi,Sentiment Analysis,positive
+34,"रेस्तरां का खाना ताज़ा और स्वादिष्ट था, यहाँ का माहौल भी बहुत सुकून भरा है।",hi,Sentiment Analysis,positive
+35,"ऑनलाइन पाठ्यक्रम ने कठिन विषयों को बहुत सरल और रोचक ढंग से समझाया।",hi,Sentiment Analysis,positive
+36,"इस लैपटॉप की गति और डिस्प्ले गुणवत्ता मेरी उम्मीदों से कहीं बेहतर निकली।",hi,Sentiment Analysis,positive
+37,"पैकेजिंग बहुत सुरक्षित थी और उत्पाद समय से एक दिन पहले ही मिल गया।",hi,Sentiment Analysis,positive
+38,"होटल के कमरे साफ-सुथरे थे और कर्मचारियों का व्यवहार अत्यंत सराहनीय था।",hi,Sentiment Analysis,positive
+39,"इस किताब को पढ़कर मुझे नई ऊर्जा मिली, लेखक की शैली बहुत प्रभावशाली है।",hi,Sentiment Analysis,positive
+40,"हेडफोन की ध्वनि गुणवत्ता अद्भुत है और पहनने में भी काफी आरामदायक हैं।",hi,Sentiment Analysis,positive
+41,"यह उत्पाद बिल्कुल बेकार है, दो दिन में ही इसका स्पीकर खराब हो गया।",hi,Sentiment Analysis,negative
+42,"डिलीवरी बहुत देर से हुई और डिब्बा भी रास्ते में फटा हुआ मिला।",hi,Sentiment Analysis,negative
+43,"खाना बहुत ठंडा और बेस्वाद था, वेटर का रवैया भी अच्छा नहीं था।",hi,Sentiment Analysis,negative
+44,"इस ऐप में बहुत सारी तकनीकी खामियाँ हैं और यह बार-बार बंद हो जाता है।",hi,Sentiment Analysis,negative
+45,"पैसे की पूरी बर्बादी, कपड़े का रंग पहली धुलाई में ही उतर गया।",hi,Sentiment Analysis,negative
+46,"होटल में बहुत शोर था और एसी भी काम नहीं कर रहा था, बहुत निराशा हुई।",hi,Sentiment Analysis,negative
+47,"फिल्म की पटकथा बेहद कमजोर और उबाऊ थी, समय व्यर्थ चला गया।",hi,Sentiment Analysis,negative
+48,"कंपनी के सहायता केंद्र से कई दिनों तक कोई उत्तर नहीं मिला, घटिया अनुभव।",hi,Sentiment Analysis,negative
+49,"जूते का आकार गलत भेजा गया और वापसी की प्रक्रिया भी बहुत जटिल है।",hi,Sentiment Analysis,negative
+50,"यह चार्जर बहुत गर्म हो जाता है और फोन को बेहद धीमी गति से चार्ज करता है।",hi,Sentiment Analysis,negative
+51,"पार्सल मंगलवार को प्राप्त हुआ और डिब्बे में सभी आवश्यक सामग्री मौजूद थी।",hi,Sentiment Analysis,neutral
+52,"कैमरे की तस्वीर दिन की रोशनी में सामान्य है, कीमत के हिसाब से ठीक-ठाक विकल्प है।",hi,Sentiment Analysis,neutral
+53,"यह एक साधारण कार्यालय की कुर्सी है जिसमें बुनियादी ऊँचाई बदलने की सुविधा है।",hi,Sentiment Analysis,neutral
+54,"होटल स्टेशन के पास स्थित है और एक रात रुकने के लिए उपयुक्त है।",hi,Sentiment Analysis,neutral
+55,"दस्तावेज़ी फिल्म में ऐतिहासिक घटनाओं को सीधे और तथ्यात्मक रूप से दिखाया गया है।",hi,Sentiment Analysis,neutral
+56,"रेस्तरां में पारंपरिक व्यंजन सामान्य कीमतों पर उपलब्ध हैं।",hi,Sentiment Analysis,neutral
+57,"नए अपडेट के बाद इंटरफेस पहले जैसा ही है, केवल कुछ छोटे बदलाव किए गए हैं।",hi,Sentiment Analysis,neutral
+58,"बैग का आकार मध्यम है और इसमें रोजमर्रा की किताबें आसानी से आ जाती हैं।",hi,Sentiment Analysis,neutral
+59,"विमान अपने निर्धारित समय पर उतरा और सामान काउंटर पर समय से मिल गया।",hi,Sentiment Analysis,neutral
+60,"पुस्तक में पहले अध्याय से लेकर पांचवें अध्याय तक बुनियादी सिद्धांत दिए गए हैं।",hi,Sentiment Analysis,neutral
+61,"ఈ సినిమా కథ మరియు సంగీతం అద్భుతంగా ఉన్నాయి, ప్రతి సన్నివేశం ఆకట్టుకుంది.",te,Sentiment Analysis,positive
+62,"ఈ ఫోన్ బ్యాటరీ మరియు కెమెరా పనితీరు సూపర్ గా ఉంది, చాలా సంతోషంగా ఉంది.",te,Sentiment Analysis,positive
+63,"కస్టమర్ సపోర్ట్ సిబ్బంది నా సమస్యను ఐదు నిమిషాల్లో పరిష్కరించారు, చాలా మంచి సేవ.",te,Sentiment Analysis,positive
+64,"రెస్టారెంట్ లో భోజనం ఎంతో రుచిగా ఉంది మరియు వాతావరణం ప్రశాంతంగా ఉంది.",te,Sentiment Analysis,positive
+65,"ఈ ఆన్లైన్ కోర్సు క్లిష్టమైన విషయాలను సులభంగా అర్థమయ్యేలా వివరించింది.",te,Sentiment Analysis,positive
+66,"ప్యాకింగ్ చాలా భద్రంగా ఉంది మరియు ఆర్డర్ సమయానికి ముందుగానే చేరింది.",te,Sentiment Analysis,positive
+67,"ల్యాప్టాప్ వేగం అద్భుతంగా ఉంది, పెద్ద ప్రాజెక్టులు కూడా సులభంగా నడుస్తున్నాయి.",te,Sentiment Analysis,positive
+68,"హోటల్ గదులు శుభ్రంగా ఉన్నాయి మరియు సిబ్బంది మర్యాదగా ప్రవర్తించారు.",te,Sentiment Analysis,positive
+69,"ఈ పుస్తకం చదవడం ఎంతో ఆనందాన్ని ఇచ్చింది, రచయిత శైలి చాలా బాగుంది.",te,Sentiment Analysis,positive
+70,"హెడ్ఫోన్స్ సౌండ్ క్వాలిటీ స్పష్టంగా ఉంది మరియు చెవులకు సౌకర్యంగా ఉన్నాయి.",te,Sentiment Analysis,positive
+71,"ఈ సేవ చాలా చెడ్డది, డబ్బు మరియు సమయం రెండూ వృధా అయ్యాయి.",te,Sentiment Analysis,negative
+72,"డెలివరీ చాలా ఆలస్యమైంది మరియు ప్యాకింగ్ పూర్తిగా పాడైంది.",te,Sentiment Analysis,negative
+73,"భోజనం చల్లగా ఉంది మరియు రుచి ఏమాత్రం బాగాలేదు, చాలా నిరాశ కలిగింది.",te,Sentiment Analysis,negative
+74,"ఈ యాప్ తరచుగా ఆగిపోతోంది మరియు ఫోన్ బ్యాటరీని త్వరగా ఖాళీ చేస్తోంది.",te,Sentiment Analysis,negative
+75,"నాణ్యత చాలా తక్కువగా ఉంది, మొదటి వాష్ లోనే బట్ట రంగు పోయింది.",te,Sentiment Analysis,negative
+76,"హోటల్ లో శబ్దం ఎక్కువగా ఉంది, ఏసీ కూడా పనిచేయడం లేదు, దారుణమైన అనుభవం.",te,Sentiment Analysis,negative
+77,"సినిమా కథనం చాలా నెమ్మదిగా మరియు బోరింగ్ గా ఉంది, నటన బలహీనంగా ఉంది.",te,Sentiment Analysis,negative
+78,"రీఫండ్ కోసం పంపిన ఇమెయిల్స్ కు రెండు వారాలైనా సమాధానం రాలేదు.",te,Sentiment Analysis,negative
+79,"ఛార్జర్ కొద్ది రోజుల్లోనే పనిచేయడం ఆపేసింది, ఇది పూర్తిగా పనికిరాని వస్తువు.",te,Sentiment Analysis,negative
+80,"ఇన్స్ట్రక్షన్ మాన్యువల్ స్పష్టంగా లేదు మరియు బాక్స్ లో కొన్ని భాగాలు లేవు.",te,Sentiment Analysis,negative
+81,"పార్శిల్ మంగళవారం మధ్యాహ్నం అందింది, బిల్లులో ఉన్న వస్తువులన్నీ లోపల ఉన్నాయి.",te,Sentiment Analysis,neutral
+82,"పగటి వెలుతురులో కెమెరా ఫోటోలు సాధారణంగా వస్తున్నాయి, ధరకు తగ్గట్టుగా ఉంది.",te,Sentiment Analysis,neutral
+83,"ఇది సాధారణ ఆఫీసు కుర్చీ, ప్రాథమిక ఎత్తు సర్దుబాటు సౌకర్యం మాత్రమే ఉంది.",te,Sentiment Analysis,neutral
+84,"రైల్వే స్టేషన్ దగ్గర ఉన్న ఈ హోటల్ ఒక రాత్రి బస చేయడానికి సరిపోతుంది.",te,Sentiment Analysis,neutral
+85,"ఈ డాక్యుమెంటరీ చారిత్రక అంశాలను నేరుగా మరియు వాస్తవికంగా వివరిస్తుంది.",te,Sentiment Analysis,neutral
+86,"రెస్టారెంట్ మెనూలో స్థానిక వంటకాలు మధ్యస్థ ధరలలో లభిస్తున్నాయి.",te,Sentiment Analysis,neutral
+87,"సాధారణ వినియోగంలో బ్యాటరీ ఒక రోజు పాటు పనిచేస్తుంది.",te,Sentiment Analysis,neutral
+88,"కొత్త అప్డేట్ లో రంగులు మారాయి కానీ ప్రధాన ఫీచర్లు మునుపటి లాగే ఉన్నాయి.",te,Sentiment Analysis,neutral
+89,"విమానం సమయానికి బయలుదేరింది మరియు చెక్ ఇన్ ప్రక్రియ సాధారణంగా జరిగింది.",te,Sentiment Analysis,neutral
+90,"షర్ట్ పరిమాణం వెబ్సైట్ లో ఇచ్చిన కొలతల ప్రకారం సరిగ్గా సరిపోయింది.",te,Sentiment Analysis,neutral
+91,"இந்த திரைப்படம் மிகவும் அருமையாக உள்ளது, இசையும் நடிப்பும் சிறப்பு.",ta,Sentiment Analysis,positive
+92,"தொலைபேசியின் பேட்டரி மற்றும் கேமரா தரம் மிகச் சிறப்பாக செயல்படுகிறது.",ta,Sentiment Analysis,positive
+93,"வாடிக்கையாளர் சேவை குழு எனது சிக்கலை விரைவாகவும் அன்பாகவும் தீர்த்தது.",ta,Sentiment Analysis,positive
+94,"உணவகத்தில் உணவு சுவையாகவும் சூடாகவும் இருந்தது, சூழலும் அமைதியாக இருந்தது.",ta,Sentiment Analysis,positive
+95,"இந்த ஆன்லைன் வகுப்பு கடினமான பாடங்களை மிகவும் தெளிவாக விளக்கியது.",ta,Sentiment Analysis,positive
+96,"பொருள் பாதுகாப்பான பேக்கிங்குடன் குறித்த நேரத்திற்கு முன்பே வந்து சேர்ந்தது.",ta,Sentiment Analysis,positive
+97,"மடிக்கணினியின் வேகம் அபாரமாக உள்ளது, பல வேலைகளை எளிதாக செய்கிறது.",ta,Sentiment Analysis,positive
+98,"விடுதி அறைகள் தூய்மையாக இருந்தன, ஊழியர்கள் மரியாதையுடன் உதவினர்.",ta,Sentiment Analysis,positive
+99,"இந்தப் புத்தகம் மிகவும் பயனுள்ளதாகவும் சிந்தனையைத் தூண்டுவதாகவும் உள்ளது.",ta,Sentiment Analysis,positive
+100,"ஹெட்போனின் ஒலித் தரம் தெளிவாகவும் காதுகளுக்கு இதமாகவும் உள்ளது.",ta,Sentiment Analysis,positive
+101,"இந்த சேவை மிகவும் மோசமாக உள்ளது, பணமும் நேரமும் வீணானது.",ta,Sentiment Analysis,negative
+102,"டெலிவரி மிகவும் தாமதமானது, பெட்டியும் உடைந்த நிலையில் வந்தது.",ta,Sentiment Analysis,negative
+103,"உணவு மிகவும் குளிர்ச்சியாகவும் சுவையற்றதாகவும் இருந்தது, மிகுந்த ஏமாற்றம்.",ta,Sentiment Analysis,negative
+104,"இந்த செயலி அடிக்கடி முடங்குகிறது மற்றும் பேட்டரியை விரைவாகக் குறைக்கிறது.",ta,Sentiment Analysis,negative
+105,"மிகவும் மட்டமான தரம், முதல் முறை துவைத்தவுடனே துணி கிழிந்துவிட்டது.",ta,Sentiment Analysis,negative
+106,"விடுதியில் அதிக சத்தம் இருந்தது, குளிரூட்டியும் வேலை செய்யவில்லை.",ta,Sentiment Analysis,negative
+107,"படத்தின் திரைக்கதை மிகவும் சலிப்பாக இருந்தது, நடிப்பும் இயல்பாக இல்லை.",ta,Sentiment Analysis,negative
+108,"பணம் திரும்பப் பெற அனுப்பிய மின்னஞ்சல்களுக்கு யாரும் பதிலளிக்கவில்லை.",ta,Sentiment Analysis,negative
+109,"சார்ஜர் வாங்கிய மூன்று நாட்களிலேயே பழுதாகிவிட்டது, பயனற்ற பொருள்.",ta,Sentiment Analysis,negative
+110,"வழிமுறைகள் குழப்பமாக இருந்தன, பெட்டியில் சில பாகங்கள் காணவில்லை.",ta,Sentiment Analysis,negative
+111,"பார்சல் செவ்வாய்க்கிழமை மதியம் வந்தது, பட்டியலில் உள்ள பொருட்கள் அனைத்தும் இருந்தன.",ta,Sentiment Analysis,neutral
+112,"பகல் வெளிச்சத்தில் கேமரா படங்கள் சுமாராக உள்ளன, விலைக்கு ஏற்ற தரம்.",ta,Sentiment Analysis,neutral
+113,"இது அடிப்படை உயர மாற்ற வசதியுடன் கூடிய சாதாரண அலுவலக நாற்காலி.",ta,Sentiment Analysis,neutral
+114,"பேருந்து நிலையத்திற்கு அருகில் உள்ள இந்த விடுதி ஒரு இரவு தங்கப் போதுமானது.",ta,Sentiment Analysis,neutral
+115,"இந்த ஆவணப்படம் வரலாற்று நிகழ்வுகளை எளிமையான முறையில் விவரிக்கிறது.",ta,Sentiment Analysis,neutral
+116,"உணவகத்தில் வழக்கமான உணவு வகைகள் மிதமான விலையில் கிடைக்கின்றன.",ta,Sentiment Analysis,neutral
+117,"சாதாரண பயன்பாட்டில் பேட்டரி ஒரு முழு வேலை நாள் வரை தாங்குகிறது.",ta,Sentiment Analysis,neutral
+118,"புதிய பதிப்பில் சில சிறிய மாற்றங்கள் மட்டுமே உள்ளன, பெரிய வேறுபாடு இல்லை.",ta,Sentiment Analysis,neutral
+119,"விமானம் திட்டமிட்ட நேரத்தில் புறப்பட்டது, சோதனை வழக்கம் போல் நடந்தது.",ta,Sentiment Analysis,neutral
+120,"சட்டையின் அளவு இணையதளத்தில் குறிப்பிட்ட அட்டவணையின்படி சரியாக இருந்தது.",ta,Sentiment Analysis,neutral
+121,"এই চলচ্চিত্রের গল্প এবং অভিনয় অসাধারণ ছিল, প্রতিটি দৃশ্য মন ছুঁয়ে গেছে।",bn,Sentiment Analysis,positive
+122,"ফোনটির ব্যাটারি এবং ক্যামেরার মান সত্যিই দারুণ, ব্যবহার করে খুব ভালো লাগছে।",bn,Sentiment Analysis,positive
+123,"গ্রাহক সেবা দল খুব দ্রুত এবং ভদ্রভাবে আমার সমস্যাটির সমাধান করে দিয়েছে।",bn,Sentiment Analysis,positive
+124,"রেস্তোরাঁর খাবার অত্যন্ত সুস্বাদু ছিল এবং পরিবেশটিও খুব মনোরম।",bn,Sentiment Analysis,positive
+125,"এই অনলাইন কোর্সটি জটিল বিষয়গুলো খুব সহজ ও স্পষ্টভাবে বুঝিয়েছে।",bn,Sentiment Analysis,positive
+126,"প্যাকেজিং খুব মজবুত ছিল এবং পণ্যটি নির্ধারিত সময়ের আগেই পৌঁছেছে।",bn,Sentiment Analysis,positive
+127,"ল্যাপটপটির গতি অবিশ্বাস্য, ভারী কাজও কোনো বাধা ছাড়াই করা যাচ্ছে।",bn,Sentiment Analysis,positive
+128,"হোটেলের ঘরগুলো পরিষ্কার ছিল এবং কর্মীদের ব্যবহার অত্যন্ত প্রশংসনীয়।",bn,Sentiment Analysis,positive
+129,"এই বইটি পড়ে অনেক কিছু শিখেছি, লেখকের উপস্থাপনা চমৎকার।",bn,Sentiment Analysis,positive
+130,"হেডফোনটির শব্দের মান পরিষ্কার এবং দীর্ঘক্ষণ পরলেও আরামদায়ক।",bn,Sentiment Analysis,positive
+131,"খুবই বাজে অভিজ্ঞতা, তিন দিনের মধ্যেই চার্জারটি নষ্ট হয়ে গেল।",bn,Sentiment Analysis,negative
+132,"ডেলিভারি এক সপ্তাহ দেরি হয়েছে এবং গ্রাহক সেবা থেকে কোনো সাহায্য পাইনি।",bn,Sentiment Analysis,negative
+133,"খাবার একদম ঠান্ডা ও বিস্বাদ ছিল, অর্থের সম্পূর্ণ অপচয় হয়েছে।",bn,Sentiment Analysis,negative
+134,"এই অ্যাপটি বারবার ক্র্যাশ করে এবং ফোনের চার্জ দ্রুত শেষ করে দেয়।",bn,Sentiment Analysis,negative
+135,"কাপড়ের মান অত্যন্ত খারাপ, প্রথমবার ধোয়ার পরেই রঙ উঠে গেছে।",bn,Sentiment Analysis,negative
+136,"হোটেলে প্রচুর শব্দ ছিল এবং এসি কাজ করছিল না, খুবই হতাশাজনক।",bn,Sentiment Analysis,negative
+137,"সিনেমার কাহিনী খুব একঘেয়ে ও দুর্বল ছিল, সময় নষ্ট হয়েছে।",bn,Sentiment Analysis,negative
+138,"টাকা ফেরতের জন্য বহুবার ইমেল করেও কোনো উত্তর পাওয়া যায়নি।",bn,Sentiment Analysis,negative
+139,"পণ্যটি ভাঙা অবস্থায় এসেছে এবং বাক্সের ভেতরে প্রয়োজনীয় যন্ত্রাংশ ছিল না।",bn,Sentiment Analysis,negative
+140,"নির্দেশিকাটি অত্যন্ত বিভ্রান্তিকর এবং যন্ত্রটি চালু করতেই সমস্যা হচ্ছে।",bn,Sentiment Analysis,negative
+141,"প্যাকেটটি মঙ্গলবার বিকেলে পৌঁছেছে এবং তালিকার সব জিনিস ভেতরে ছিল।",bn,Sentiment Analysis,neutral
+142,"দিনের আলোয় ক্যামেরার ছবি মোটামুটি ভালো, দামের তুলনায় সাধারণ মান।",bn,Sentiment Analysis,neutral
+143,"এটি সাধারণ অফিস চেয়ার যেখানে কেবল উচ্চতা পরিবর্তনের সুবিধা রয়েছে।",bn,Sentiment Analysis,neutral
+144,"স্টেশনের কাছাকাছি এই হোটেলটি এক রাত থাকার জন্য মোটামুটি উপযুক্ত।",bn,Sentiment Analysis,neutral
+145,"তথ্যচিত্রটিতে ঐতিহাসিক ঘটনাবলি সহজ এবং নিরপেক্ষভাবে তুলে ধরা হয়েছে।",bn,Sentiment Analysis,neutral
+146,"রেস্তোরাঁয় প্রচলিত স্থানীয় খাবারগুলো মাঝারি দামে পাওয়া যায়।",bn,Sentiment Analysis,neutral
+147,"সাধারণ ব্যবহারে ব্যাটারি প্রায় এক কর্মদিবস পর্যন্ত চলে।",bn,Sentiment Analysis,neutral
+148,"নতুন আপডেটে মূল কাঠামো আগের মতোই আছে, শুধু সামান্য পরিবর্তন হয়েছে।",bn,Sentiment Analysis,neutral
+149,"বিমানটি নির্ধারিত সময়েই ছেড়েছে এবং চেক-ইন প্রক্রিয়া স্বাভাবিক ছিল।",bn,Sentiment Analysis,neutral
+150,"শার্টের মাপ ওয়েবসাইটের তালিকা অনুযায়ী ঠিকঠাক মিলেছে।",bn,Sentiment Analysis,neutral
+151,"La película fue maravillosa y las actuaciones estuvieron verdaderamente brillantes.",es,Sentiment Analysis,positive
+152,"El servicio al cliente resolvió mi problema en minutos, una atención excelente.",es,Sentiment Analysis,positive
+153,"Este portátil es increíblemente rápido y su pantalla ofrece colores vibrantes.",es,Sentiment Analysis,positive
+154,"La comida estaba deliciosa y el ambiente del restaurante resultó muy acogedor.",es,Sentiment Analysis,positive
+155,"El curso en línea explica conceptos complejos con una claridad admirable.",es,Sentiment Analysis,positive
+156,"El envío llegó antes de lo previsto y el paquete venía perfectamente protegido.",es,Sentiment Analysis,positive
+157,"Un libro fascinante que mantiene el interés desde la primera página hasta el final.",es,Sentiment Analysis,positive
+158,"La habitación del hotel estaba impecable y el personal fue muy amable.",es,Sentiment Analysis,positive
+159,"Estos auriculares tienen un sonido nítido y una batería de larga duración.",es,Sentiment Analysis,positive
+160,"Gran calidad de materiales, superó por completo todas mis expectativas.",es,Sentiment Analysis,positive
+161,"El servicio fue terrible y la comida llegó completamente fría a la mesa.",es,Sentiment Analysis,negative
+162,"Pésima calidad, el cargador dejó de funcionar después de apenas dos días.",es,Sentiment Analysis,negative
+163,"La entrega se retrasó una semana y nadie respondió a mis mensajes de reclamo.",es,Sentiment Analysis,negative
+164,"Esta aplicación se cierra sola todo el tiempo y consume demasiada batería.",es,Sentiment Analysis,negative
+165,"Una pérdida total de dinero, la tela se rompió en el primer lavado.",es,Sentiment Analysis,negative
+166,"Experiencia horrible en el hotel por el ruido nocturno y el aire acondicionado roto.",es,Sentiment Analysis,negative
+167,"La película resultó aburrida, lenta y con un guion muy predecible.",es,Sentiment Analysis,negative
+168,"Estoy muy decepcionado con esta compra porque faltaban piezas en la caja.",es,Sentiment Analysis,negative
+169,"Atención al cliente deficiente; ignoraron mi solicitud de reembolso.",es,Sentiment Analysis,negative
+170,"Las instrucciones eran confusas y el producto llegó con varios rayones.",es,Sentiment Analysis,negative
+171,"El paquete llegó el martes por la tarde con todos los artículos de la factura.",es,Sentiment Analysis,neutral
+172,"La cámara toma fotos aceptables con buena luz, un rendimiento estándar por el precio.",es,Sentiment Analysis,neutral
+173,"Es una silla de oficina sencilla con ajuste básico de altura.",es,Sentiment Analysis,neutral
+174,"El restaurante ofrece platos tradicionales a precios moderados.",es,Sentiment Analysis,neutral
+175,"El documental presenta los hechos históricos en orden cronológico directo.",es,Sentiment Analysis,neutral
+176,"La batería dura aproximadamente una jornada laboral con uso normal.",es,Sentiment Analysis,neutral
+177,"La habitación era pequeña pero limpia, adecuada para una estancia corta.",es,Sentiment Analysis,neutral
+178,"La actualización mantiene las funciones principales sin grandes cambios.",es,Sentiment Analysis,neutral
+179,"El vuelo salió a la hora programada y el embarque transcurrió sin demoras.",es,Sentiment Analysis,neutral
+180,"La talla de la camisa coincide con las medidas indicadas en la tienda.",es,Sentiment Analysis,neutral
+181,"Le produit est excellent, robuste et très facile à utiliser au quotidien.",fr,Sentiment Analysis,positive
+182,"Le service client a réglé ma demande rapidement avec une grande courtoisie.",fr,Sentiment Analysis,positive
+183,"Un film remarquable porté par une mise en scène et une musique magnifiques.",fr,Sentiment Analysis,positive
+184,"Le repas était savoureux et l'accueil au restaurant vraiment chaleureux.",fr,Sentiment Analysis,positive
+185,"Cette formation en ligne rend les notions techniques accessibles et captivantes.",fr,Sentiment Analysis,positive
+186,"Livraison rapide et emballage soigné, l'appareil est arrivé en parfait état.",fr,Sentiment Analysis,positive
+187,"Cet ordinateur portable est silencieux, fluide et doté d'une autonomie impressionnante.",fr,Sentiment Analysis,positive
+188,"Les chambres de l'hôtel étaient propres et le personnel très attentionné.",fr,Sentiment Analysis,positive
+189,"Un livre passionnant que je recommande vivement à tous les lecteurs curieux.",fr,Sentiment Analysis,positive
+190,"La qualité sonore de ce casque est exceptionnelle et très équilibrée.",fr,Sentiment Analysis,positive
+191,"Mauvaise expérience, le service est lent et je ne le recommande pas.",fr,Sentiment Analysis,negative
+192,"Qualité médiocre, l'appareil est tombé en panne au bout de trois jours.",fr,Sentiment Analysis,negative
+193,"Les plats sont arrivés froids et sans saveur, une énorme déception.",fr,Sentiment Analysis,negative
+194,"Cette application plante sans arrêt depuis la dernière mise à jour.",fr,Sentiment Analysis,negative
+195,"Une perte d'argent totale, le tissu s'est déchiré dès le premier lavage.",fr,Sentiment Analysis,negative
+196,"Séjour horrible à l'hôtel à cause du bruit et de la climatisation cassée.",fr,Sentiment Analysis,negative
+197,"Le scénario du film était ennuyeux et les dialogues manquaient de naturel.",fr,Sentiment Analysis,negative
+198,"Colis livré avec une semaine de retard et plusieurs pièces manquaient.",fr,Sentiment Analysis,negative
+199,"Aucun retour du support client après deux semaines d'attente pour un remboursement.",fr,Sentiment Analysis,negative
+200,"Le mode d'emploi est incompréhensible et le boîtier présentait des rayures.",fr,Sentiment Analysis,negative
+201,"Le colis est arrivé mardi après-midi et contenait tous les articles commandés.",fr,Sentiment Analysis,neutral
+202,"L'appareil photo donne des résultats corrects en plein jour pour cette gamme.",fr,Sentiment Analysis,neutral
+203,"C'est une chaise de bureau classique avec un réglage simple en hauteur.",fr,Sentiment Analysis,neutral
+204,"Le restaurant propose une carte habituelle à des tarifs intermédiaires.",fr,Sentiment Analysis,neutral
+205,"Le documentaire retrace les événements historiques de façon factuelle et sobre.",fr,Sentiment Analysis,neutral
+206,"La batterie tient environ une journée de travail avec une utilisation modérée.",fr,Sentiment Analysis,neutral
+207,"La chambre était petite mais propre, convenable pour une nuit de passage.",fr,Sentiment Analysis,neutral
+208,"La nouvelle version conserve l'interface existante avec quelques ajustements mineurs.",fr,Sentiment Analysis,neutral
+209,"L'avion a décollé à l'heure prévue et l'enregistrement s'est déroulé normalement.",fr,Sentiment Analysis,neutral
+210,"La taille du vêtement correspond exactement au guide affiché sur le site.",fr,Sentiment Analysis,neutral
+211,"الخدمة ممتازة والمنتج عالي الجودة ووصل بسرعة فائقة.",ar,Sentiment Analysis,positive
+212,"فريق الدعم الفني كان متعاوناً للغاية وحل المشكلة خلال دقائق معدودة.",ar,Sentiment Analysis,positive
+213,"فيلم رائع بقصة مؤثرة وإخراج متقن يستحق المشاهدة بالتأكيد.",ar,Sentiment Analysis,positive
+214,"الطعام في المطعم لذيذ وطازج والأجواء هادئة ومريحة للغاية.",ar,Sentiment Analysis,positive
+215,"الدورة التدريبية تشرح المفاهيم المعقدة بأسلوب واضح وممتع جداً.",ar,Sentiment Analysis,positive
+216,"أداء الحاسوب المحمول سريع ومبهر وبطاريته تدوم لساعات طويلة.",ar,Sentiment Analysis,positive
+217,"التغليف محكم وآمن وقد وصل الطلب قبل الموعد المحدد بيوم كامل.",ar,Sentiment Analysis,positive
+218,"غرف الفندق نظيفة ومرتبة والضيافة كانت على أعلى مستوى من الاحترافية.",ar,Sentiment Analysis,positive
+219,"كتاب ملهم ومفيد جداً، أسلوب الكاتب سلس وجذاب من البداية للنهاية.",ar,Sentiment Analysis,positive
+220,"جودة الصوت في هذه السماعات نقية وممتازة ومريحة عند الاستخدام الطويل.",ar,Sentiment Analysis,positive
+221,"تجربة سيئة للغاية والدعم الفني لا يستجيب لرسائل العملاء.",ar,Sentiment Analysis,negative
+222,"جودة رديئة جداً، توقف الشاحن عن العمل بعد يومين فقط من الشراء.",ar,Sentiment Analysis,negative
+223,"وصل الطعام بارداً وبلا طعم، أشعر بخيبة أمل كبيرة من هذا المطعم.",ar,Sentiment Analysis,negative
+224,"التطبيق يتعطل باستمرار بعد التحديث الأخير ويستنزف البطارية بسرعة.",ar,Sentiment Analysis,negative
+225,"إهدار كامل للمال، تمزق القماش منذ الغسلة الأولى.",ar,Sentiment Analysis,negative
+226,"إقامة مزعجة في الفندق بسبب الضوضاء العالية وتعطل جهاز التكييف.",ar,Sentiment Analysis,negative
+227,"قصة الفيلم مملة وبطيئة والأداء التمثيلي كان ضعيفاً للغاية.",ar,Sentiment Analysis,negative
+228,"تأخر الشحن لمدة أسبوع ووصل الصندوق مكسوراً مع نقص في القطع.",ar,Sentiment Analysis,negative
+229,"خدمة عملاء فاشلة، لم يرد أحد على طلب استرداد الأموال حتى الآن.",ar,Sentiment Analysis,negative
+230,"التعليمات غير واضحة والمنتج يحتوي على خدوش واضحة عند الفتح.",ar,Sentiment Analysis,negative
+231,"وصل الطرد ظهر يوم الثلاثاء وكانت جميع الأغراض المذكورة في الفاتورة موجودة.",ar,Sentiment Analysis,neutral
+232,"الكاميرا تلتقط صوراً مقبولة في إضاءة النهار، وهي مناسبة مقارنة بسعرها.",ar,Sentiment Analysis,neutral
+233,"إنه كرسي مكتب تقليدي مزود بإمكانية تعديل الارتفاع الأساسية فقط.",ar,Sentiment Analysis,neutral
+234,"يقدم المطعم أطباقاً تقليدية معتادة بأسعار متوسطة.",ar,Sentiment Analysis,neutral
+235,"يعرض الفيلم الوثائقي التسلسل التاريخي للأحداث بأسلوب مباشر وموضوعي.",ar,Sentiment Analysis,neutral
+236,"تدوم البطارية قرابة يوم عمل واحد عند الاستخدام العادي للتصفح والرسائل.",ar,Sentiment Analysis,neutral
+237,"كانت الغرفة صغيرة ولكنها نظيفة، وتفي بالغرض لإقامة قصيرة لليلة واحدة.",ar,Sentiment Analysis,neutral
+238,"يحافظ التحديث الجديد على التصميم السابق مع بعض التعديلات الطفيفة.",ar,Sentiment Analysis,neutral
+239,"أقلعت الطائرة في موعدها المحدد وسارت إجراءات السفر بشكل اعتيادي.",ar,Sentiment Analysis,neutral
+240,"مقاس القميص مطابق لجدول القياسات المعروض على الموقع الإلكتروني.",ar,Sentiment Analysis,neutral

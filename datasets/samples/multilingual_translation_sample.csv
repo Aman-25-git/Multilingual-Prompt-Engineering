@@ -1,0 +1,7 @@
+id,text,language,task,source_language,target_language,target_text
+1,"ఈ సినిమా చాలా బాగుంది",te,Machine Translation,te,en,"This movie is very good"
+2,"यह उत्पाद बहुत अच्छा है",hi,Machine Translation,hi,en,"This product is very good"
+3,"இந்த புத்தகம் மிகவும் பயனுள்ளது",ta,Machine Translation,ta,en,"This book is very useful"
+4,"La inteligencia artificial transforma la educación",es,Machine Translation,es,en,"Artificial intelligence transforms education"
+5,"Les modèles multilingues améliorent la communication",fr,Machine Translation,fr,en,"Multilingual models improve communication"
+6,"الذكاء الاصطناعي يساعد في تحليل اللغات",ar,Machine Translation,ar,en,"Artificial intelligence helps in language analysis"
