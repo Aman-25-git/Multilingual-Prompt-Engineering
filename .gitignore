@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+venv/
+env/
+uploads/datasets/*
+uploads/reports/*
+datasets/uploaded/*
+datasets/processed/*
+datasets/train/*
+datasets/test/*
+experiments/logs/*
+experiments/results/*
+.pytest_cache/
