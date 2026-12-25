@@ -1,0 +1,68 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">Train Classifier &amp; Run Prompt Evaluation Pipeline</h2>
+
+<div class="glass-card p-4 mb-4">
+  <h5 class="fw-bold mb-3">1. Train &amp; Test Multilingual Classifier (Train/Test Split)</h5>
+  <form method="POST" class="row g-3 align-items-end" data-loading="Training multilingual TF-IDF + LogisticRegression classifier...">
+    <input type="hidden" name="action" value="train_classifier">
+    <div class="col-md-8">
+      <label class="form-label">Select Preprocessed Dataset</label>
+      <select name="dataset_id" class="form-select" required>
+        {% for d in datasets %}
+        <option value="{{ d.dataset_id }}">#{{ d.dataset_id }} - {{ d.filename }} ({{ d.rows }} rows, {{ d.status }})</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="col-md-4"><button type="submit" class="btn btn-electric w-100">Train &amp; Test Model</button></div>
+  </form>
+</div>
+
+{% if training_summary %}
+<div class="glass-card p-4 mb-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h5 class="fw-bold mb-0">Trained Model Summary</h5>
+    <span class="badge bg-success">{{ training_summary.model_type }}</span>
+  </div>
+  <div class="row g-3 mb-3">
+    <div class="col-md-3"><div class="p-3 border border-secondary rounded"><small class="text-secondary">Train / Test Samples</small><div class="fs-5 fw-bold">{{ training_summary.train_samples }} / {{ training_summary.test_samples }}</div></div></div>
+    <div class="col-md-3"><div class="p-3 border border-secondary rounded"><small class="text-secondary">Train Accuracy</small><div class="fs-5 fw-bold text-info">{{ (training_summary.train_accuracy * 100) | round(2) }}%</div></div></div>
+    <div class="col-md-3"><div class="p-3 border border-secondary rounded"><small class="text-secondary">Test Accuracy</small><div class="fs-5 fw-bold text-success">{{ (training_summary.test_accuracy * 100) | round(2) }}%</div></div></div>
+    <div class="col-md-3"><div class="p-3 border border-secondary rounded"><small class="text-secondary">Test F1-Score</small><div class="fs-5 fw-bold text-warning">{{ (training_summary.test_f1 * 100) | round(2) }}%</div></div></div>
+  </div>
+  {% if training_summary.per_language %}
+  <div class="table-responsive">
+    <table class="table table-dark table-sm">
+      <thead><tr><th>Language</th><th>Test Samples</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1-Score</th></tr></thead>
+      <tbody>
+        {% for row in training_summary.per_language %}
+        <tr>
+          <td><span class="badge bg-primary">{{ row.language.upper() }}</span></td>
+          <td>{{ row.samples }}</td>
+          <td class="text-success fw-bold">{{ (row.accuracy * 100) | round(2) }}%</td>
+          <td>{{ (row.precision * 100) | round(2) }}%</td>
+          <td>{{ (row.recall * 100) | round(2) }}%</td>
+          <td>{{ (row.f1_score * 100) | round(2) }}%</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+</div>
+{% endif %}
+
+<div class="glass-card p-4">
+  <h5 class="fw-bold mb-3">2. Run Prompt Strategy Evaluation Experiment</h5>
+  <form method="POST" class="row g-3 align-items-end" data-loading="Executing prompt evaluation pipeline...">
+    <input type="hidden" name="action" value="run_experiment">
+    <div class="col-md-8">
+      <label class="form-label">Select Configured Experiment</label>
+      <select name="experiment_id" class="form-select">
+        {% for e in experiments %}<option value="{{ e.experiment_id }}">#{{ e.experiment_id }} - {{ e.experiment_name }} ({{ e.task }})</option>{% endfor %}
+      </select>
+    </div>
+    <div class="col-md-4"><button type="submit" class="btn btn-outline-info w-100">Run Evaluation</button></div>
+  </form>
+</div>
+{% endblock %}

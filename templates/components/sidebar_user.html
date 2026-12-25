@@ -1,0 +1,22 @@
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <div class="sidebar-crest">
+      <i class="bi bi-stars fs-3" style="color: #f6d365;"></i>
+    </div>
+    <h5 class="fw-bold gradient-text-light mb-0">LinguaPrompt AI</h5>
+    <small style="color: rgba(254, 243, 199, 0.65); font-size: 0.74rem;">Researcher Workspace</small>
+  </div>
+  <nav class="nav flex-column">
+    <a class="nav-link {% if request.endpoint == 'user.dashboard' %}active{% endif %}" href="{{ url_for('user.dashboard') }}"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+    <a class="nav-link {% if request.endpoint == 'user.predict' %}active{% endif %}" href="{{ url_for('user.predict') }}"><i class="bi bi-stars me-2"></i>Prompt Studio</a>
+    <a class="nav-link {% if request.endpoint == 'user.compare_prompts' %}active{% endif %}" href="{{ url_for('user.compare_prompts') }}"><i class="bi bi-columns-gap me-2"></i>Compare Prompts</a>
+    <a class="nav-link {% if request.endpoint == 'user.prompt_selection' %}active{% endif %}" href="{{ url_for('user.prompt_selection') }}"><i class="bi bi-braces me-2"></i>Prompt Strategies</a>
+    <a class="nav-link {% if request.endpoint == 'user.results' %}active{% endif %}" href="{{ url_for('user.results') }}"><i class="bi bi-clipboard-check me-2"></i>Latest Result</a>
+    <a class="nav-link {% if request.endpoint == 'user.performance' %}active{% endif %}" href="{{ url_for('user.performance') }}"><i class="bi bi-trophy me-2"></i>Performance</a>
+    <a class="nav-link {% if request.endpoint == 'user.graphs' %}active{% endif %}" href="{{ url_for('user.graphs') }}"><i class="bi bi-bar-chart-line me-2"></i>Graphs</a>
+    <a class="nav-link {% if request.endpoint == 'history.history' %}active{% endif %}" href="{{ url_for('history.history') }}"><i class="bi bi-clock-history me-2"></i>Prediction History</a>
+    <a class="nav-link {% if request.endpoint == 'user.profile' %}active{% endif %}" href="{{ url_for('user.profile') }}"><i class="bi bi-person-badge me-2"></i>Profile</a>
+    <a class="nav-link text-warning mt-2" href="{{ url_for('main.index') }}"><i class="bi bi-house-door me-2"></i>Landing Studio</a>
+    <a class="nav-link text-danger" href="{{ url_for('auth.user_logout') }}"><i class="bi bi-box-arrow-right me-2"></i>Logout</a>
+  </nav>
+</aside>

@@ -1,0 +1,27 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">Language-Wise &amp; Resource-Level Analysis</h2>
+<div class="glass-card p-4 mb-4">
+  <canvas id="langDetailChart" height="110"></canvas>
+</div>
+<div class="glass-card p-4 table-responsive">
+  <table class="table table-dark">
+    <thead><tr><th>Language</th><th>Evaluations</th><th>Avg Accuracy</th><th>Avg F1-Score</th><th>Best Prompt Strategy</th><th>Best F1</th></tr></thead>
+    <tbody>
+      {% for l in analytics.language_summary %}
+      <tr>
+        <td class="fw-bold">{{ l.language.upper() }}</td>
+        <td>{{ l.runs }}</td>
+        <td>{{ (l.avg_accuracy * 100) | round(2) }}%</td>
+        <td>{{ (l.avg_f1 * 100) | round(2) }}%</td>
+        <td><code>{{ l.best_strategy }}</code></td>
+        <td class="text-success fw-bold">{{ (l.best_f1 * 100) | round(2) }}%</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>renderLanguageChart('langDetailChart', {{ analytics.language_summary | tojson }});</script>
+{% endblock %}

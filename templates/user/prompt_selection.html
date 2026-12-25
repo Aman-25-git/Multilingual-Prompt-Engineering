@@ -1,0 +1,18 @@
+{% extends 'user/base_user.html' %}
+{% block user_content %}
+<h2 class="fw-bold mb-4">Multilingual Prompt Strategy Library</h2>
+<div class="row g-3">
+  {% for s in strategies %}
+  <div class="col-md-6">
+    <div class="glass-card p-3 h-100">
+      <div class="d-flex justify-content-between mb-2">
+        <h6 class="fw-bold mb-0">{{ s.strategy_name }}</h6>
+        <span class="badge badge-strategy">{{ s.strategy_type }}</span>
+      </div>
+      <p class="small text-secondary mb-2">{{ s.description }}</p>
+      <div class="prompt-preview">{{ s.template }}</div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

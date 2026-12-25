@@ -1,0 +1,83 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-2">LLM Provider &amp; Hybrid Inference Configuration</h2>
+<p class="text-secondary mb-4">Connect Google Gemini, OpenAI, Groq, Local Ollama, or run the built-in Hybrid ML + Prompt-Engineered Adaptive Engine.</p>
+
+<div class="glass-card p-4 mb-4">
+  <form method="POST" class="row g-3" data-loading="Saving LLM provider configuration...">
+    <input type="hidden" name="action" value="save">
+    <div class="col-md-4">
+      <label class="form-label">Provider Mode</label>
+      <select name="llm_provider" id="llmProviderSelect" class="form-select">
+        <option value="hybrid_local_api" {% if settings.llm_provider == 'hybrid_local_api' %}selected{% endif %}>Hybrid ML + Prompt Engine (Auto API)</option>
+        <option value="gemini" {% if settings.llm_provider == 'gemini' %}selected{% endif %}>Google Gemini API</option>
+        <option value="openai" {% if settings.llm_provider == 'openai' %}selected{% endif %}>OpenAI / Groq / OpenRouter</option>
+        <option value="ollama" {% if settings.llm_provider == 'ollama' %}selected{% endif %}>Local Ollama (localhost:11434)</option>
+      </select>
+    </div>
+    <div class="col-md-4">
+      <label class="form-label">Default Model</label>
+      <select name="llm_model" id="llmModelSelect" class="form-select">
+        {% for m in models %}<option value="{{ m }}" {% if settings.llm_model == m %}selected{% endif %}>{{ m }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="col-md-4">
+      <label class="form-label">API Key (Gemini / OpenAI / Groq)</label>
+      <input type="password" name="llm_api_key" value="{{ settings.llm_api_key }}" class="form-control" placeholder="Paste API key (optional for Hybrid/Ollama)">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">API Base URL</label>
+      <input type="text" name="llm_api_base" id="llmApiBase" value="{{ settings.llm_api_base }}" class="form-control">
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Default Temperature</label>
+      <input type="text" name="default_temperature" value="{{ settings.default_temperature }}" class="form-control">
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Max Output Tokens</label>
+      <input type="text" name="default_max_tokens" value="{{ settings.default_max_tokens }}" class="form-control">
+    </div>
+    <div class="col-12 d-flex gap-3">
+      <button type="submit" class="btn btn-electric px-4"><i class="bi bi-save me-2"></i>Save Settings</button>
+    </div>
+  </form>
+</div>
+
+<div class="glass-card p-4">
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+    <div>
+      <h5 class="fw-bold mb-1">Live LLM Connection Diagnostics</h5>
+      <small class="text-secondary">Verify active provider routing, latency, and Telugu sample inference.</small>
+    </div>
+    <form method="POST" data-loading="Testing live LLM connection...">
+      <input type="hidden" name="action" value="test">
+      <button type="submit" class="btn btn-ivory-outline px-4"><i class="bi bi-plug-fill me-2"></i>Test Live LLM Connection</button>
+    </form>
+  </div>
+
+  {% if test_result %}
+  <div class="mt-3 p-3 rounded-4 bg-gold-soft">
+    <div><strong>Active Engine:</strong> <code>{{ test_result.provider_used }}</code> | <strong>Model:</strong> <code>{{ test_result.model }}</code> | <strong>Latency:</strong> {{ test_result.latency_ms }} ms</div>
+    <div class="small mt-1"><strong>Sample Output:</strong> {{ test_result.sample_output }}</div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  document.getElementById('llmProviderSelect').addEventListener('change', (e) => {
+    const base = document.getElementById('llmApiBase');
+    const model = document.getElementById('llmModelSelect');
+    if (e.target.value === 'gemini') {
+      base.value = 'https://generativelanguage.googleapis.com/v1beta';
+      model.value = 'gemini-2.5-flash';
+    } else if (e.target.value === 'ollama') {
+      base.value = 'http://127.0.0.1:11434';
+      model.value = 'llama3.2:latest';
+    } else if (e.target.value === 'openai') {
+      base.value = 'https://api.openai.com/v1';
+      model.value = 'gpt-4o-mini';
+    }
+  });
+</script>
+{% endblock %}

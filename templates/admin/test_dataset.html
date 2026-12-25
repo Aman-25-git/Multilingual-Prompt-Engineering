@@ -1,0 +1,38 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">Interactive Multilingual Prompt Sandbox</h2>
+<div class="glass-card p-4 mb-4">
+  <form method="POST">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label">NLP Task</label>
+        <select name="task" class="form-select">{% for t in tasks %}<option value="{{ t }}">{{ t }}</option>{% endfor %}</select>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Language</label>
+        <select name="language" class="form-select">
+          <option value="auto">Auto-Detect</option>
+          {% for code, info in languages.items() %}<option value="{{ code }}">{{ info.name }} ({{ code }})</option>{% endfor %}
+        </select>
+      </div>
+      <div class="col-12">
+        <label class="form-label">Test Input Text</label>
+        <textarea name="test_text" rows="3" class="form-control" placeholder="Enter Telugu, Hindi, Tamil, English, Spanish, French, or Arabic text..." required></textarea>
+      </div>
+      <div class="col-12"><button type="submit" class="btn btn-electric">Compare Strategies</button></div>
+    </div>
+  </form>
+</div>
+{% if test_output %}
+<div class="glass-card p-4 table-responsive">
+  <table class="table table-dark">
+    <thead><tr><th>Strategy</th><th>Detected Lang</th><th>Predicted</th><th>Confidence</th><th>Output</th></tr></thead>
+    <tbody>
+      {% for row in test_output %}
+      <tr><td><code>{{ row.strategy_code }}</code></td><td>{{ row.language_name }}</td><td><span class="badge bg-success">{{ row.predicted_label }}</span></td><td>{{ row.confidence or 'N/A' }}</td><td>{{ row.output_text }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+{% endblock %}

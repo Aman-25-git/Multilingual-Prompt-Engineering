@@ -1,0 +1,5 @@
+.auth-box {
+  max-width: 460px;
+  margin: 3.5rem auto;
+  border-top: 4px solid var(--gold-primary);
+}

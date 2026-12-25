@@ -1,0 +1,26 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">Experiment Results (ACC_RESULT, PRECISION, RECALL, F1, CM)</h2>
+<div class="glass-card p-4 table-responsive">
+  <table class="table table-dark table-hover align-middle">
+    <thead><tr><th>Experiment</th><th>Strategy</th><th>Lang</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1-Score</th><th>Confusion Matrix</th><th>Time (s)</th></tr></thead>
+    <tbody>
+      {% for r in results %}
+      <tr>
+        <td>{{ r.experiment_name }}</td>
+        <td><code>{{ r.strategy_code }}</code></td>
+        <td><span class="badge bg-primary">{{ r.language.upper() }}</span></td>
+        <td class="text-success fw-bold">{{ (r.accuracy * 100) | round(2) }}%</td>
+        <td>{{ (r.precision * 100) | round(2) }}%</td>
+        <td>{{ (r.recall * 100) | round(2) }}%</td>
+        <td class="text-info fw-bold">{{ (r.f1_score * 100) | round(2) }}%</td>
+        <td class="small"><code>{{ r.cm_parsed.matrix }}</code></td>
+        <td>{{ r.execution_time }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="9" class="text-center text-secondary">No experiment results recorded yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

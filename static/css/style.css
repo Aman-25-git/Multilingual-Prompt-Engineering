@@ -1,0 +1,136 @@
+:root {
+  --bg-ivory: #faf6ee;
+  --bg-cream: #fdfbf7;
+  --card-surface: rgba(255, 253, 248, 0.94);
+  --sidebar-top: #1c1306;
+  --sidebar-bottom: #0c0802;
+  --gold-bright: #e6b83c;
+  --gold-primary: #c48f16;
+  --gold-deep: #966909;
+  --gold-soft: rgba(196, 143, 22, 0.14);
+  --border-gold: rgba(184, 134, 11, 0.24);
+  --text-main: #1f1a12;
+  --text-muted: #6e604b;
+  --emerald: #10b981;
+  --shadow-warm: 0 12px 32px rgba(102, 74, 18, 0.08);
+}
+
+html, body {
+  background: radial-gradient(circle at 85% 8%, rgba(230, 184, 60, 0.14) 0%, transparent 45%),
+              radial-gradient(circle at 18% 85%, rgba(196, 143, 22, 0.08) 0%, transparent 45%),
+              var(--bg-ivory);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #9a6d09 0%, #d49b1a 48%, #704b03 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-light {
+  background: linear-gradient(135deg, #fce38a 0%, #e6b83c 55%, #ffffff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-electric {
+  background: linear-gradient(135deg, #d8a11f 0%, #b57c0a 100%);
+  border: 1px solid rgba(255, 228, 148, 0.45);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(181, 124, 10, 0.28);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.btn-electric:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(181, 124, 10, 0.4);
+  filter: brightness(1.06);
+  color: #fff;
+}
+
+.btn-ivory-outline {
+  background: #fffdf8;
+  border: 1px solid rgba(184, 134, 11, 0.35);
+  color: #3a2d18;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: all 0.22s ease;
+}
+
+.btn-ivory-outline:hover {
+  background: rgba(230, 184, 60, 0.14);
+  border-color: var(--gold-primary);
+  color: #1f1a12;
+  transform: translateY(-1px);
+}
+
+.form-control, .form-select {
+  background-color: #ffffff;
+  border: 1px solid rgba(184, 134, 11, 0.26);
+  color: var(--text-main);
+  border-radius: 12px;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: #ffffff;
+  border-color: var(--gold-primary);
+  color: var(--text-main);
+  box-shadow: 0 0 0 0.22rem rgba(196, 143, 22, 0.18);
+}
+
+.form-label {
+  color: #4a3d28;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.text-secondary {
+  color: var(--text-muted) !important;
+}
+
+/* Unify dark bootstrap table overrides cleanly into luxury gold-ivory tables */
+.table, .table-dark {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--text-main);
+  --bs-table-border-color: rgba(184, 134, 11, 0.16);
+  --bs-table-hover-bg: rgba(230, 184, 60, 0.08);
+  --bs-table-hover-color: var(--text-main);
+  color: var(--text-main);
+}
+
+.table thead th, .table-dark thead th {
+  background: rgba(230, 184, 60, 0.11);
+  color: #5c4209;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid rgba(184, 134, 11, 0.28);
+}
+
+code {
+  color: #8b5a00;
+  background: rgba(230, 184, 60, 0.14);
+  padding: 0.14rem 0.4rem;
+  border-radius: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84em;
+}
+
+.bg-gold-soft {
+  background: rgba(230, 184, 60, 0.14) !important;
+  color: #5c4209 !important;
+  border: 1px solid rgba(184, 134, 11, 0.22);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #f3ecdd; }
+::-webkit-scrollbar-thumb { background: rgba(181, 124, 10, 0.42); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(181, 124, 10, 0.68); }

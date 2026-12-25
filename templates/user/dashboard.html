@@ -1,0 +1,25 @@
+{% extends 'user/base_user.html' %}
+{% block user_content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h2 class="fw-bold mb-0">Welcome, {{ session.get('name') }}</h2>
+  <a href="{{ url_for('user.predict') }}" class="btn btn-electric">New Multilingual Prompt Test</a>
+</div>
+<div class="row g-3 mb-4">
+  <div class="col-md-4"><div class="kpi-card p-3"><small class="text-secondary fw-semibold">Your Predictions</small><div class="kpi-value" style="color: #9a6d09;">{{ my_count }}</div></div></div>
+  <div class="col-md-4"><div class="kpi-card p-3"><small class="text-secondary fw-semibold">Top Benchmark Strategy</small><div class="kpi-value fs-4 text-success mt-1">{{ analytics.kpis.best_strategy }}</div></div></div>
+  <div class="col-md-4"><div class="kpi-card p-3"><small class="text-secondary fw-semibold">Available Strategies</small><div class="kpi-value" style="color: #9a6d09;">{{ analytics.kpis.total_strategies }}</div></div></div>
+</div>
+<div class="glass-card p-4 table-responsive">
+  <h5 class="fw-bold mb-3">Your Recent Predictions</h5>
+  <table class="table table-dark">
+    <thead><tr><th>ID</th><th>Text</th><th>Lang</th><th>Task</th><th>Strategy</th><th>Predicted</th></tr></thead>
+    <tbody>
+      {% for p in recent_predictions %}
+      <tr><td>#{{ p.prediction_id }}</td><td>{{ p.input_text[:55] }}</td><td>{{ p.language.upper() }}</td><td>{{ p.task }}</td><td><code>{{ p.prompt_strategy }}</code></td><td><span class="badge bg-success">{{ p.predicted_label }}</span></td></tr>
+      {% else %}
+      <tr><td colspan="6" class="text-secondary">No predictions yet. Click "New Multilingual Prompt Test" to begin.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

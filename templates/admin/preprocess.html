@@ -1,0 +1,33 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">Multilingual Dataset Pre-Processing</h2>
+<div class="glass-card p-4 mb-4">
+  <form method="POST" class="row g-3 align-items-end" data-loading="Normalizing Unicode & detecting languages...">
+    <div class="col-md-6">
+      <label class="form-label">Select Dataset</label>
+      <select name="dataset_id" class="form-select" required>
+        {% for d in datasets %}
+        <option value="{{ d.dataset_id }}">#{{ d.dataset_id }} - {{ d.filename }} ({{ d.rows }} rows)</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label class="form-label">Test Split Ratio</label>
+      <input type="number" step="0.05" min="0.1" max="0.5" name="test_split" value="0.3" class="form-control">
+    </div>
+    <div class="col-md-3">
+      <button type="submit" class="btn btn-electric w-100">Run Preprocessing</button>
+    </div>
+  </form>
+</div>
+{% if summary %}
+<div class="glass-card p-4">
+  <h5 class="text-success fw-bold">Preprocessing Summary</h5>
+  <ul class="mb-0">
+    <li>Initial Rows: {{ summary.initial_rows }} | Clean Rows: {{ summary.cleaned_rows }} (Duplicates removed: {{ summary.duplicates_removed }})</li>
+    <li>Train Split: {{ summary.train_rows }} | Test Split: {{ summary.test_rows }}</li>
+    <li>Detected Languages: {{ summary.languages }}</li>
+  </ul>
+</div>
+{% endif %}
+{% endblock %}

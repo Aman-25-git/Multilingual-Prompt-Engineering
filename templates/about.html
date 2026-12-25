@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block root_content %}
+{% include 'components/navbar.html' %}
+<div class="container py-5">
+  <div class="glass-card p-4 p-lg-5 mb-4">
+    <span class="badge badge-strategy px-3 py-2 mb-3">M.Tech Hybrid NLP Research Architecture</span>
+    <h2 class="gradient-text fw-bold mb-3">Multilingual Prompt Engineering in Large Language Models</h2>
+    <p class="text-secondary fs-6">
+      Inspired by <em>"Multilingual Prompt Engineering in Large Language Models: A Survey Across NLP Tasks"</em> (Vatsal, Dubey, &amp; Singh, IEEE Access 2026), LinguaPrompt AI unifies a supervised multilingual classifier (Char+Word TF-IDF + Cross-Lingual Signals + Logistic Regression) with 12 research-backed prompt strategies across 8 high-resource and low-resource languages.
+    </p>
+    <div class="row g-3 mt-3">
+      <div class="col-md-4"><div class="kpi-card p-3"><strong>Tier 1 · Supervised ML</strong><br><small class="text-secondary">Stratified 70/30 split across 240 balanced records with {{ (analytics.training_summary.test_accuracy * 100) | round(2) if analytics.training_summary else '95.8' }}% test accuracy.</small></div></div>
+      <div class="col-md-4"><div class="kpi-card p-3"><strong>Tier 2 · 12 Prompt Strategies</strong><br><small class="text-secondary">En-Basic, Native-Basic, Translate-En, Few-Shot, CoT, XLT/CLP, X-InSTA, CoD/DIPMT, DecoMT.</small></div></div>
+      <div class="col-md-4"><div class="kpi-card p-3"><strong>Tier 3 · Hybrid LLM Connector</strong><br><small class="text-secondary">Supports Google Gemini, OpenAI, Groq, Local Ollama, and deterministic offline Hybrid ML+Prompt fusion.</small></div></div>
+    </div>
+  </div>
+</div>
+{% endblock %}

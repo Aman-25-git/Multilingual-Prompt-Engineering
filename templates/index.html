@@ -1,0 +1,312 @@
+{% extends 'base.html' %}
+{% block root_content %}
+{% include 'components/navbar.html' %}
+
+<div class="container py-4 py-lg-5">
+  {% include 'components/toast_messages.html' %}
+
+  <!-- Hero Section -->
+  <section class="hero-banner p-4 p-lg-5 mb-5 reveal-up">
+    <canvas id="heroNeuralCanvas" class="hero-canvas"></canvas>
+    <div class="row align-items-center g-5 hero-content py-2">
+      <div class="col-lg-7">
+        <span class="badge badge-strategy px-3 py-2 mb-3">
+          <i class="bi bi-stars me-1"></i>Hybrid M.Tech NLP Platform &bull; IEEE Access 2026 Architecture
+        </span>
+        <h1 class="display-5 fw-bolder mb-3" style="color: #1c1408; line-height: 1.15; letter-spacing: -0.02em;">
+          One Prompt.<br>
+          <span class="gradient-text">Many Languages.</span><br>
+          Global Intelligence.
+        </h1>
+        <p class="lead mb-4" style="color: #54462f; max-width: 560px; font-size: 1.06rem;">
+          Craft, benchmark, and optimize multilingual prompts across high- and low-resource scripts using our hybrid supervised ML + Large Language Model pipeline.
+        </p>
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <a href="{{ url_for('auth.user_login') }}" class="btn btn-electric btn-lg px-4">
+            <i class="bi bi-rocket-takeoff-fill me-2"></i>Launch Prompt Lab &rarr;
+          </a>
+          <a href="{{ url_for('auth.admin_login') }}" class="btn btn-ivory-outline btn-lg px-4">
+            <i class="bi bi-shield-check me-2"></i>Admin Console
+          </a>
+          <a href="#liveDemo" class="text-decoration-none fw-semibold ms-1" style="color: #8b5a00;">
+            Try Live Demo <i class="bi bi-arrow-down-circle ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-5 position-relative d-flex align-items-center justify-content-center" style="min-height: 290px;">
+        <div class="floating-pill p1">Hello<br><small style="color:#f6d365;">English</small></div>
+        <div class="floating-pill p2">Bonjour<br><small style="color:#f6d365;">Français</small></div>
+        <div class="floating-pill p3">నమస్తే<br><small style="color:#f6d365;">తెలుగు</small></div>
+        <div class="floating-pill p4">नमस्ते<br><small style="color:#f6d365;">हिन्दी</small></div>
+        <div class="floating-pill p5">مرحبا<br><small style="color:#f6d365;">العربية</small></div>
+        <div class="floating-pill p6">Hola<br><small style="color:#f6d365;">Español</small></div>
+
+        <svg width="260" height="260" viewBox="0 0 240 240" aria-hidden="true">
+          <defs>
+            <radialGradient id="landingOrb" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(253, 230, 138, 0.92)"/>
+              <stop offset="55%" stop-color="rgba(212, 148, 21, 0.42)"/>
+              <stop offset="100%" stop-color="rgba(212, 148, 21, 0)"/>
+            </radialGradient>
+          </defs>
+          <circle cx="120" cy="120" r="108" fill="url(#landingOrb)"/>
+          <g class="globe-spin-slow">
+            <circle cx="120" cy="120" r="80" stroke="#b57c0a" stroke-width="2" stroke-dasharray="6 4" fill="rgba(255,253,248,0.28)"/>
+            <ellipse cx="120" cy="120" rx="40" ry="80" stroke="#966909" stroke-width="1.6" fill="none"/>
+            <ellipse cx="120" cy="120" rx="80" ry="32" stroke="#966909" stroke-width="1.6" fill="none"/>
+            <line x1="40" y1="120" x2="200" y2="120" stroke="#b57c0a" stroke-width="1.3"/>
+            <line x1="120" y1="40" x2="120" y2="200" stroke="#b57c0a" stroke-width="1.3"/>
+          </g>
+          <circle cx="120" cy="120" r="32" fill="#1c1306" stroke="#f6d365" stroke-width="2.5"/>
+          <path d="M108 120H132M120 108V132" stroke="#f6d365" stroke-width="2.3" stroke-linecap="round"/>
+          <circle cx="120" cy="120" r="7" fill="#f6d365"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Benchmark Highlights Strip -->
+  {% set acc_display = (analytics.training_summary.test_accuracy * 100) if analytics.training_summary else analytics.kpis.highest_accuracy %}
+  <section class="glass-card p-4 mb-5 reveal-up reveal-delay-1">
+    <div class="row text-center g-4 align-items-center">
+      <div class="col-6 col-md-3 border-end border-warning border-opacity-25">
+        <div class="kpi-value gradient-text" data-count-to="8" data-suffix="+">8+</div>
+        <div class="small fw-semibold text-secondary">High &amp; Low-Resource Languages</div>
+      </div>
+      <div class="col-6 col-md-3 border-end border-warning border-opacity-25">
+        <div class="kpi-value gradient-text" data-count-to="{{ acc_display | round(1) }}" data-decimals="1" data-suffix="%">{{ acc_display | round(1) }}%</div>
+        <div class="small fw-semibold text-secondary">Held-Out Test Accuracy</div>
+      </div>
+      <div class="col-6 col-md-3 border-end border-warning border-opacity-25">
+        <div class="kpi-value gradient-text" data-count-to="{{ analytics.kpis.total_strategies }}">{{ analytics.kpis.total_strategies }}</div>
+        <div class="small fw-semibold text-secondary">Prompt Engineering Strategies</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="kpi-value gradient-text" data-count-to="240">240</div>
+        <div class="small fw-semibold text-secondary">Balanced Benchmark Samples</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Tier Hybrid M.Tech Architecture Section -->
+  <section id="architecture" class="mb-5">
+    <div class="text-center mb-4">
+      <span class="badge badge-strategy px-3 py-2 mb-2">Hybrid Architecture</span>
+      <h2 class="fw-bold mb-2">Built for Rigorous Multilingual NLP Research</h2>
+      <p class="text-secondary mx-auto" style="max-width: 640px;">
+        Unifying Unicode-safe preprocessing, supervised cross-lingual classification, and survey-grounded prompting strategies in one clean workflow.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4 reveal-up reveal-delay-1">
+        <div class="kpi-card p-4 h-100">
+          <div class="kpi-icon-badge mb-3"><i class="bi bi-translate"></i></div>
+          <h5 class="fw-bold mb-2">1. Script &amp; Language Engine</h5>
+          <p class="text-secondary small mb-0">
+            Preserves Unicode NFC integrity for Telugu, Hindi, Tamil, Bengali, Arabic, Spanish, French, and English with automatic script detection and bilingual lexical glosses.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal-up reveal-delay-2">
+        <div class="kpi-card p-4 h-100">
+          <div class="kpi-icon-badge mb-3"><i class="bi bi-braces-asterisk"></i></div>
+          <h5 class="fw-bold mb-2">2. 12 Prompt Strategies</h5>
+          <p class="text-secondary small mb-0">
+            Compare En-Basic, Native-Basic, Translate-En, Few-Shot, Chain-of-Thought, Cross-Lingual (XLT/CLP), Semantic Alignment (X-InSTA), CoD, and DecoMT side-by-side.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal-up reveal-delay-3">
+        <div class="kpi-card p-4 h-100">
+          <div class="kpi-icon-badge mb-3"><i class="bi bi-cpu-fill"></i></div>
+          <h5 class="fw-bold mb-2">3. Hybrid ML + LLM Fusion</h5>
+          <p class="text-secondary small mb-0">
+            Fuses a trained TF-IDF + LogisticRegression classifier with live Google Gemini, OpenAI, Groq, or Local Ollama inference, generating confusion matrices and CSV reports.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Multilingual Coverage & Stylized Golden Map -->
+  <section id="languages" class="glass-card p-4 p-lg-5 mb-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <span class="badge badge-strategy px-3 py-2 mb-2">Global Script Coverage</span>
+        <h3 class="fw-bold mb-3">Break Language Barriers Across 8 Writing Systems</h3>
+        <p class="text-secondary mb-4">
+          Evaluate how prompting strategies bridge resource gaps between high-resource languages and low-resource Dravidian, Indo-Aryan, and Afro-Asiatic scripts.
+        </p>
+        <div class="d-flex flex-wrap gap-2" id="landingLangBadges">
+          <button type="button" class="mode-chip active demo-preset" data-lang="te" data-text="ఈ సినిమా చాలా బాగుంది, కథ మరియు నటన అద్భుతంగా ఉన్నాయి">తెలుగు Telugu</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="hi" data-text="यह स्मार्टफोन बेहद शानदार है और इसकी बैटरी पूरे दो दिन चलती है।">हिन्दी Hindi</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="ta" data-text="இந்த திரைப்படம் மிகவும் அருமையாக உள்ளது, இசை சிறப்பு.">தமிழ் Tamil</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="bn" data-text="এই চলচ্চিত্রের গল্প এবং অভিনয় অসাধারণ ছিল।">বাংলা Bengali</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="ar" data-text="الخدمة ممتازة والمنتج عالي الجودة ووصل بسرعة فائقة.">العربية Arabic</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="es" data-text="La película fue maravillosa y las actuaciones brillantes.">Español Spanish</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="fr" data-text="Le produit est excellent, robuste et très facile à utiliser.">Français French</button>
+          <button type="button" class="mode-chip demo-preset" data-lang="en" data-text="Outstanding performance and crystal clear audio quality!">English EN</button>
+        </div>
+      </div>
+
+      <div class="col-lg-6 text-center">
+        <svg viewBox="0 0 320 175" class="w-100" style="max-width: 420px;" aria-hidden="true">
+          <defs>
+            <linearGradient id="landingGoldMap" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e6b83c"/>
+              <stop offset="100%" stop-color="#9a6d09"/>
+            </linearGradient>
+          </defs>
+          <path d="M28 42 Q62 24 94 40 L84 68 Q68 78 52 64 Z" fill="url(#landingGoldMap)" opacity="0.82"/>
+          <path d="M72 90 Q94 86 102 116 L86 152 Q70 136 66 112 Z" fill="url(#landingGoldMap)" opacity="0.78"/>
+          <path d="M140 32 Q178 22 200 40 L190 62 Q164 64 144 52 Z" fill="url(#landingGoldMap)" opacity="0.86"/>
+          <path d="M146 68 Q182 66 192 100 L174 144 Q148 134 142 98 Z" fill="url(#landingGoldMap)" opacity="0.8"/>
+          <path d="M200 36 Q262 26 294 58 L276 90 Q238 100 206 76 Z" fill="url(#landingGoldMap)" opacity="0.9"/>
+          <path d="M254 114 Q284 108 298 132 L278 150 Q252 146 250 126 Z" fill="url(#landingGoldMap)" opacity="0.82"/>
+          <circle cx="64" cy="52" r="4.5" fill="#1c1306" stroke="#fde68a" stroke-width="2"/>
+          <circle cx="164" cy="46" r="4.5" fill="#1c1306" stroke="#fde68a" stroke-width="2"/>
+          <circle cx="178" cy="76" r="4.5" fill="#1c1306" stroke="#fde68a" stroke-width="2"/>
+          <circle cx="234" cy="74" r="5.5" fill="#1c1306" stroke="#fde68a" stroke-width="2.5"/>
+          <circle cx="252" cy="70" r="4.5" fill="#1c1306" stroke="#fde68a" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Interactive Live Demo Card -->
+  <section id="liveDemo" class="glass-card p-4 p-lg-5 mb-5">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5">
+        <span class="badge badge-strategy px-3 py-2 mb-2">Interactive Try-It</span>
+        <h3 class="fw-bold mb-2">Test a Multilingual Prompt Live</h3>
+        <p class="text-secondary small mb-3">
+          Select any language preset above or type your own text to inspect automatic language detection, prompt construction, and hybrid ML + LLM inference.
+        </p>
+        <div class="d-flex align-items-center gap-3 p-3 rounded-4 bg-gold-soft">
+          <svg width="56" height="56" viewBox="0 0 120 120" class="brain-float flex-shrink-0" aria-hidden="true">
+            <path d="M60 22C42 22 28 34 28 50C28 60 33 68 41 73V82C41 86 44 89 48 89H72C76 89 79 86 79 82V73C87 68 92 60 92 50C92 34 78 22 60 22Z" fill="#d49415"/>
+            <path d="M60 26V84M40 46C46 46 50 51 60 51C70 51 74 46 80 46M43 62C49 62 53 66 60 66C67 66 71 62 77 62" stroke="#fffbeb" stroke-width="3" stroke-linecap="round" fill="none"/>
+          </svg>
+          <div class="small">
+            <strong>Best Benchmark Strategy:</strong> <code>{{ analytics.kpis.best_strategy }}</code><br>
+            <span class="text-secondary">Top Accuracy: {{ analytics.kpis.highest_accuracy }}%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <form id="landingDemoForm">
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label class="form-label">Language</label>
+              <select id="demoLang" class="form-select">
+                <option value="auto">Auto-Detect</option>
+                {% for code, info in languages.items() %}
+                <option value="{{ code }}">{{ info.name }} ({{ code.upper() }})</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Prompt Strategy</label>
+              <select id="demoStrategy" class="form-select">
+                {% for s in strategies %}
+                <option value="{{ s.strategy_code }}" {% if s.strategy_code == 'semantic_alignment' %}selected{% endif %}>{{ s.strategy_name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+          <div class="mb-3">
+            <textarea id="demoText" rows="3" class="form-control" required>ఈ సినిమా చాలా బాగుంది, కథ మరియు నటన అద్భుతంగా ఉన్నాయి</textarea>
+          </div>
+          <div class="d-flex gap-3">
+            <button type="submit" class="btn btn-electric px-4">
+              <i class="bi bi-play-fill me-1"></i>Run Live Inference
+            </button>
+            <a href="{{ url_for('auth.user_login') }}" class="btn btn-ivory-outline px-4">Open Full Studio</a>
+          </div>
+        </form>
+
+        <div id="demoResultBox" class="mt-3 p-3 rounded-4 d-none bg-gold-soft">
+          <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+            <div>
+              <span class="badge bg-success me-1" id="demoPredLabel">POSITIVE</span>
+              <span class="badge bg-light text-dark border" id="demoLangTag">TE</span>
+              <span class="badge bg-light text-dark border" id="demoConfTag">95%</span>
+            </div>
+            <small class="text-secondary" id="demoLatencyTag">0.01s</small>
+          </div>
+          <div class="small fw-semibold mb-2" id="demoOutputMsg"></div>
+          <details>
+            <summary class="small fw-semibold" style="cursor:pointer; color:#8b5a00;">View Constructed Prompt</summary>
+            <pre class="prompt-preview mt-2 mb-0" id="demoPromptCode"></pre>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Clean Editorial Footer -->
+<footer class="py-4 mt-4" style="background: linear-gradient(180deg, #1c1306, #0d0802); color: #f8f1e3; border-top: 1px solid rgba(230, 184, 60, 0.25);">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+    <div>
+      <strong class="gradient-text-light">LinguaPrompt AI</strong>
+      <small class="d-block" style="color: rgba(248, 241, 227, 0.65);">Multilingual Prompt Engineering in Large Language Models &bull; Hybrid M.Tech Research Platform</small>
+    </div>
+    <div class="d-flex gap-3 small">
+      <a href="{{ url_for('main.about') }}" class="text-decoration-none" style="color: #fde68a;">Research Survey</a>
+      <a href="{{ url_for('auth.user_login') }}" class="text-decoration-none" style="color: #fde68a;">Researcher Portal</a>
+      <a href="{{ url_for('auth.admin_login') }}" class="text-decoration-none" style="color: #fde68a;">Admin Console</a>
+    </div>
+  </div>
+</footer>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  document.querySelectorAll('.demo-preset').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.demo-preset').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('demoLang').value = btn.dataset.lang;
+      document.getElementById('demoText').value = btn.dataset.text;
+    });
+  });
+
+  document.getElementById('landingDemoForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const text = document.getElementById('demoText').value.trim();
+    if (!text) return;
+    const strategy = document.getElementById('demoStrategy').value;
+    showLoading('Executing Multilingual Prompt Pipeline...', `Strategy: ${strategy} · Hybrid ML + LLM`);
+    try {
+      const resp = await fetch('/api/predict', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text,
+          language: document.getElementById('demoLang').value,
+          task: 'Sentiment Analysis',
+          prompt_strategy: strategy,
+        }),
+      });
+      const data = await resp.json();
+      if (resp.ok) {
+        document.getElementById('demoPredLabel').textContent = (data.predicted_label || 'OK').toUpperCase();
+        document.getElementById('demoLangTag').textContent = `${data.detected_language.name} (${data.detected_language.code.toUpperCase()})`;
+        document.getElementById('demoConfTag').textContent = data.confidence ? `${Math.round(data.confidence * 100)}% conf` : 'Generated';
+        document.getElementById('demoLatencyTag').textContent = `${data.execution_time}s`;
+        document.getElementById('demoOutputMsg').textContent = data.output_text;
+        document.getElementById('demoPromptCode').textContent = data.prompt_rendered;
+        document.getElementById('demoResultBox').classList.remove('d-none');
+      }
+    } finally {
+      hideLoading();
+    }
+  });
+</script>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block root_content %}
+<div class="layout-wrapper">
+  {% include 'components/sidebar_user.html' %}
+  <main class="content-area">
+    {% include 'components/toast_messages.html' %}
+    {% block user_content %}{% endblock %}
+  </main>
+</div>
+{% endblock %}

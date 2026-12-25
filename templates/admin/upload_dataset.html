@@ -1,0 +1,42 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">Upload Multilingual Dataset</h2>
+<div class="row g-4">
+  <div class="col-lg-7">
+    <div class="glass-card p-4">
+      <form method="POST" enctype="multipart/form-data" data-loading="Validating dataset schema...">
+        <div class="mb-3">
+          <label class="form-label">Primary NLP Task</label>
+          <select name="task" class="form-select">
+            {% for t in tasks %}<option value="{{ t }}">{{ t }}</option>{% endfor %}
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Select Dataset File (CSV, XLSX, JSON)</label>
+          <input type="file" name="dataset_file" class="form-control" accept=".csv,.xlsx,.xls,.json" required>
+          <small class="text-secondary">Required columns: <code>text</code> (or <code>source_text</code>), optional <code>language</code>, <code>label</code> / <code>target_text</code>.</small>
+        </div>
+        <button type="submit" class="btn btn-electric">Upload &amp; Validate</button>
+      </form>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="glass-card p-4 mb-3">
+      <h5 class="fw-bold">Full Multilingual Benchmark (240 Rows)</h5>
+      <p class="text-secondary small">Load the balanced 240-record benchmark spanning 8 languages: English (en), Hindi (hi), Telugu (te), Tamil (ta), Bengali (bn), Spanish (es), French (fr), and Arabic (ar).</p>
+      <form method="POST">
+        <input type="hidden" name="load_benchmark" value="1">
+        <button type="submit" class="btn btn-electric w-100">Load 240-Row Benchmark Dataset</button>
+      </form>
+    </div>
+    <div class="glass-card p-4">
+      <h5 class="fw-bold">Quick-Start Sample (24 Rows)</h5>
+      <p class="text-secondary small">Load the compact 24-record multilingual sentiment sample for rapid smoke testing.</p>
+      <form method="POST">
+        <input type="hidden" name="load_sample" value="1">
+        <button type="submit" class="btn btn-outline-info w-100">Load Compact Sample Dataset</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

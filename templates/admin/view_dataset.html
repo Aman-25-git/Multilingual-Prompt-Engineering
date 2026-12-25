@@ -1,0 +1,30 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2 class="fw-bold mb-0">View Dataset Records</h2>
+  <form method="GET" class="d-flex gap-2">
+    <select name="dataset_id" class="form-select" onchange="this.form.submit()">
+      {% for d in datasets %}
+      <option value="{{ d.dataset_id }}" {% if selected and d.dataset_id == selected.dataset_id %}selected{% endif %}>
+        #{{ d.dataset_id }} - {{ d.filename }} ({{ d.status }})
+      </option>
+      {% endfor %}
+    </select>
+  </form>
+</div>
+{% if selected %}
+<div class="glass-card p-4 table-responsive">
+  <p class="text-secondary small">Task: <strong>{{ selected.task }}</strong> | Languages: <strong>{{ selected.language_scope }}</strong> | Rows: <strong>{{ selected.rows }}</strong></p>
+  <table class="table table-dark table-hover align-middle">
+    <thead><tr>{% for c in columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>{% for c in columns %}<td>{{ r[c] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="glass-card p-4">No datasets uploaded yet.</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,42 @@
+.glass-card {
+  background: var(--card-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-gold);
+  border-radius: 20px;
+  box-shadow: var(--shadow-warm);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(196, 143, 22, 0.48);
+  box-shadow: 0 16px 38px rgba(135, 95, 16, 0.13);
+}
+
+.kpi-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff 0%, #fcf7ea 100%);
+  border: 1px solid rgba(184, 134, 11, 0.22);
+  box-shadow: 0 10px 26px rgba(102, 74, 18, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(168, 118, 14, 0.15);
+}
+
+.kpi-icon-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(230, 184, 60, 0.22), rgba(181, 124, 10, 0.12));
+  border: 1px solid rgba(184, 134, 11, 0.28);
+  color: #a67205;
+  font-size: 1.35rem;
+}

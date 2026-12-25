@@ -1,0 +1,29 @@
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <div class="sidebar-crest">
+      <i class="bi bi-shield-lock-fill fs-3" style="color: #f6d365;"></i>
+    </div>
+    <h5 class="fw-bold gradient-text-light mb-0">LinguaPrompt AI</h5>
+    <small style="color: rgba(254, 243, 199, 0.65); font-size: 0.74rem;">Super Admin Console</small>
+  </div>
+  <nav class="nav flex-column">
+    <a class="nav-link {% if request.endpoint == 'admin.dashboard' %}active{% endif %}" href="{{ url_for('admin.dashboard') }}"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+    <a class="nav-link {% if request.endpoint == 'dataset.upload_dataset' %}active{% endif %}" href="{{ url_for('dataset.upload_dataset') }}"><i class="bi bi-cloud-upload me-2"></i>Upload Dataset</a>
+    <a class="nav-link {% if request.endpoint == 'dataset.view_dataset' %}active{% endif %}" href="{{ url_for('dataset.view_dataset') }}"><i class="bi bi-table me-2"></i>View Dataset</a>
+    <a class="nav-link {% if request.endpoint == 'preprocessing.preprocess' %}active{% endif %}" href="{{ url_for('preprocessing.preprocess') }}"><i class="bi bi-sliders me-2"></i>Pre-Processing</a>
+    <a class="nav-link {% if request.endpoint == 'experiment.experiments' %}active{% endif %}" href="{{ url_for('experiment.experiments') }}"><i class="bi bi-cpu me-2"></i>Experiments Setup</a>
+    <a class="nav-link {% if request.endpoint == 'experiment.train_dataset' %}active{% endif %}" href="{{ url_for('experiment.train_dataset') }}"><i class="bi bi-play-circle me-2"></i>Train &amp; Test Pipeline</a>
+    <a class="nav-link {% if request.endpoint == 'experiment.test_dataset' %}active{% endif %}" href="{{ url_for('experiment.test_dataset') }}"><i class="bi bi-terminal me-2"></i>Interactive Testing</a>
+    <a class="nav-link {% if request.endpoint == 'prompt.prompt_methods' %}active{% endif %}" href="{{ url_for('prompt.prompt_methods') }}"><i class="bi bi-braces me-2"></i>Prompt Methods</a>
+    <a class="nav-link {% if request.endpoint == 'evaluation.results' %}active{% endif %}" href="{{ url_for('evaluation.results') }}"><i class="bi bi-clipboard-data me-2"></i>Results &amp; CM</a>
+    <a class="nav-link {% if request.endpoint == 'evaluation.graphs' %}active{% endif %}" href="{{ url_for('evaluation.graphs') }}"><i class="bi bi-bar-chart-line me-2"></i>Graphs</a>
+    <a class="nav-link {% if request.endpoint == 'evaluation.language_analysis' %}active{% endif %}" href="{{ url_for('evaluation.language_analysis') }}"><i class="bi bi-globe2 me-2"></i>Language Analysis</a>
+    <a class="nav-link {% if request.endpoint == 'evaluation.reports' %}active{% endif %}" href="{{ url_for('evaluation.reports') }}"><i class="bi bi-file-earmark-spreadsheet me-2"></i>Reports</a>
+    <a class="nav-link {% if request.endpoint == 'admin.view_users' %}active{% endif %}" href="{{ url_for('admin.view_users') }}"><i class="bi bi-people me-2"></i>User Data</a>
+    <a class="nav-link {% if request.endpoint == 'admin.user_history' %}active{% endif %}" href="{{ url_for('admin.user_history') }}"><i class="bi bi-clock-history me-2"></i>User History</a>
+    <a class="nav-link {% if request.endpoint == 'admin.user_predictions' %}active{% endif %}" href="{{ url_for('admin.user_predictions') }}"><i class="bi bi-chat-square-text me-2"></i>User Predictions</a>
+    <a class="nav-link {% if request.endpoint == 'admin.model_settings' %}active{% endif %}" href="{{ url_for('admin.model_settings') }}"><i class="bi bi-gear me-2"></i>LLM Settings</a>
+    <a class="nav-link text-warning mt-2" href="{{ url_for('main.index') }}"><i class="bi bi-house-door me-2"></i>Landing Studio</a>
+    <a class="nav-link text-danger" href="{{ url_for('auth.admin_logout') }}"><i class="bi bi-box-arrow-right me-2"></i>Logout</a>
+  </nav>
+</aside>

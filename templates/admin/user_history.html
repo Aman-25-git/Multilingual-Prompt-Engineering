@@ -1,0 +1,14 @@
+{% extends 'admin/base_admin.html' %}
+{% block admin_content %}
+<h2 class="fw-bold mb-4">User Activity Logs</h2>
+<div class="glass-card p-4 table-responsive">
+  <table class="table table-dark">
+    <thead><tr><th>ID</th><th>User</th><th>Activity</th><th>Route</th><th>Timestamp</th></tr></thead>
+    <tbody>
+      {% for l in logs %}
+      <tr><td>{{ l.history_id }}</td><td>{{ l.name or 'Guest' }}</td><td>{{ l.activity }}</td><td><code>{{ l.route }}</code></td><td>{{ l.timestamp }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

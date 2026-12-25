@@ -1,0 +1,16 @@
+{% extends 'user/base_user.html' %}
+{% block user_content %}
+<h2 class="fw-bold mb-4">Prompt Strategy Benchmark Rankings</h2>
+<div class="glass-card p-4 table-responsive">
+  <table class="table table-dark">
+    <thead><tr><th>Rank</th><th>Strategy</th><th>Evaluations</th><th>Avg Accuracy</th><th>Avg Precision</th><th>Avg Recall</th><th>Avg F1</th></tr></thead>
+    <tbody>
+      {% for r in analytics.rankings %}
+      <tr><td>#{{ loop.index }}</td><td><code>{{ r.strategy_code }}</code></td><td>{{ r.evaluations }}</td><td>{{ (r.avg_accuracy*100)|round(2) }}%</td><td>{{ (r.avg_precision*100)|round(2) }}%</td><td>{{ (r.avg_recall*100)|round(2) }}%</td><td class="text-success fw-bold">{{ (r.avg_f1*100)|round(2) }}%</td></tr>
+      {% else %}
+      <tr><td colspan="7" class="text-secondary">No benchmark experiments executed by Admin yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

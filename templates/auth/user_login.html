@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block root_content %}
+{% include 'components/navbar.html' %}
+<div class="container">
+  <div class="auth-box glass-card p-4">
+    <h3 class="fw-bold mb-1">Researcher Login</h3>
+    {% include 'components/toast_messages.html' %}
+    <form method="POST">
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" name="password" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-electric w-100 mb-3">Sign In</button>
+      <div class="text-center small">
+        No account? <a href="{{ url_for('auth.user_register') }}" class="text-info">Register here</a>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}
